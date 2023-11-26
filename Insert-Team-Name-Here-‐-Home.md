@@ -1,4 +1,6 @@
-Welcome to the devops wiki!!!
+Welcome to the Insert Team Name Here devops wiki!!!
+
+Within this wiki, is various documentation that can be used by both users and developers, to aid in using the application.
 
 ### Contents:
 * [Internationalisation](https://github.com/willsephton/devops/wiki/Internationalisation)
