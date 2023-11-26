@@ -4,5 +4,6 @@ Within this wiki, is various documentation that can be used by both users and de
 
 ### Contents
 * [Internationalisation](https://github.com/willsephton/devops/wiki/Internationalisation)
+* [Licensing](https://github.com/willsephton/devops/wiki/Licensing)
 * [Markers](https://github.com/willsephton/devops/wiki/Markers)
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
