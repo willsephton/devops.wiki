@@ -9,13 +9,31 @@ Within this wiki, is various documentation that can be used by both users and de
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
 
 ### Team Roles
-* Iona Pitt - Back End
-* Kyle Roberts - Client Side
-* William Sephton - Back End
-* Quinn Toye - Client Side
-* Blaise Tyree - Back End
+| Name    | Role (Client/Back) |
+| -------- | ------- |
+| Kyle Roberts  | Clientside    |
+| Quinn Toye | Clientside     |
+| Iona Pitt    | Backend, Documentation & Organisation    |
+| Blaise Tyree    | Backend    |
+| William Sephton  | Backend    |
 
+### List of Technologies Being Used In DevOps Project
+- Hosting: Azure VM
+- Database: MySql
+- Languages: Java, HTML, CSS, JS
+- Complier: Springboot, Maven, and Jetty
 
+- Collaboration between the team through Discord (for voice) and GitHub (for code)
+- Deployment of the website will be carried out using Docker containers and a Jetty bridge to allow WAR files to be deployed without hard coding them onto the VM every time
+- Map is integrated using leaflet and OpenStreetMaps
+- The REST API will be created using spring to allow the use of stubs which will let us work collaboratively without having the code completed
+
+Security:
+- A hashing algorithm will be used in between the database and the web application.
+- Fail2Ban has been installed on the VM to stop brute forcing into the VM through SSH
+
+Group Work Flow: 
+- Meetings every Sunday and Monday to review progress and help each other out with any errors.
 
 # Updates to Page
 
