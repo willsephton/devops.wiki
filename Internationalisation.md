@@ -58,9 +58,13 @@ After this, it is time to add the functionality to a JSP page:
 
 ![How the Cookie Locale Filter is called in the jsp pages](https://github.com/willsephton/devops/assets/115091926/3cc6c93e-e775-49f1-a726-0a8d65868df1)
 
-To localize a JSP page we use JSTL in combination with the resource bundles, in order to make use of them we use the prefix 'fmt' shown above and the `<fmt:setBundle>` tag to set the resource bundle. Because our resource bundle file is messages.properties, thus, we set the value of basename attribute as messages.
+To localize a JSP page we use JSTL (stored in the POM file) in combination with the resource bundles, in order to make use of them we use the prefix 'fmt' shown above and the `<fmt:setBundle>` tag to set the resource bundle. Because our resource bundle file is messages.properties, thus, we set the value of basename attribute as messages.
 
 We can then access the cookie value by using the expression `cookie['lang'].value` (in the `<fmt:setLocale>` and the `<html>` tags). Allowing the page to use that value as the preferred locale.
+
+jstl and javax.servlet-api dependencies are stored in our pom.xml file:
+
+![POM file](https://github.com/willsephton/devops/assets/115091926/42783a01-461d-4dfe-9ba8-ae184570c1ac)
 
 Finally, we then use `<fmt:message>` tag to refer to the defined key in our properties file, calling the key-value pair using the 'key' attribute. As shown below:
 
