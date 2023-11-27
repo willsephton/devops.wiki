@@ -30,7 +30,7 @@ This will then take you back to the home page, where you can view the language c
 
 ![Language In German](https://github.com/willsephton/devops/assets/115091926/9a2b544f-37eb-41b0-a181-4c7cd886db05)
 
-Finally, if you want to change the language again, press the 'Change Language' button again, or above its written as 'Sprache ändern'. This will then take you to the change language page again, however, this time the language of that page will be in German:
+Finally, if you want to change the language again, press the 'Change Language' button again, or above its written as 'Sprache ändern', in French this is written as 'Changer de langue'. This will then take you to the change language page again, however, this time the language of that page will be in German:
 
 ![Language Changed in Different Language](https://github.com/willsephton/devops/assets/115091926/2ba73678-b45a-48f3-aa42-c1011644f308)
 
