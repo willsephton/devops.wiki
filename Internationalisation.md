@@ -33,3 +33,7 @@ This will then take you back to the home page, where you can view the language c
 Finally, if you want to change the language again, press the 'Change Language' button again, or above its written as 'Sprache ändern'. This will then take you to the change language page again, however, this time the language of that page will be in German:
 
 ![Language Changed in Different Language](https://github.com/willsephton/devops/assets/115091926/2ba73678-b45a-48f3-aa42-c1011644f308)
+
+Above was a guide on how to change the language when running the application, below this is documentation for a developer should they wish to make any changes to the code or how it works. 
+
+# Developers Guide
