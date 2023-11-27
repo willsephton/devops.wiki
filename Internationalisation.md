@@ -76,3 +76,8 @@ Finally, we then use `<fmt:message>` tag to refer to the defined key in our prop
 If you are planning on creating a new page, I would suggest checking the message property files for any message labels that already exist and making use of them, before adding your own labels. This is to not only save storage space but also reduce the risk of duplication, which may cause issues within the application.
 
 ### Class Diagram
+
+
+# Updates to Page
+
+1. Kyle Roberts created the page and added information up to the 'Class Diagrams' section on the 27/11/2023
