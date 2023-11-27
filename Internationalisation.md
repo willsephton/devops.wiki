@@ -5,3 +5,31 @@ Internationalization (i18n) is the process of designing and developing software 
 
 # User Guide
 ### How to Change Language
+
+To change language, you would need to navigate to the homepage of the Insert Team Name Here Application, you then press the 'Change Language' button:
+
+![Choose Language Button](https://github.com/willsephton/devops/assets/115091926/2574ed58-793e-4a3d-a3bd-2fdddb7baf45)
+
+After this, it will take you to the Change Language page within the application:
+
+![Change Language Page](https://github.com/willsephton/devops/assets/115091926/5f4737f6-b4f0-478c-9982-cabd8f9d9ffd)
+
+You then need to select a language from one of the three options (English, German or French) presented (For this demo I chose German):
+
+![Change Language Page select option](https://github.com/willsephton/devops/assets/115091926/3fa81d84-d005-41f1-8bbe-3805db804536)
+
+This will then give you a confirmation message when the language has been changed:
+
+![Language Chosen and Changed](https://github.com/willsephton/devops/assets/115091926/ef97a849-a554-49ca-9c3e-daa7e26d7962)
+
+Once this is complete, you then click the home button at the top of the page:
+
+![Language Chosen and Changed Home button highlight](https://github.com/willsephton/devops/assets/115091926/19ac58ce-54af-4dd1-a715-b03f37904900)
+
+This will then take you back to the home page, where you can view the language changes on not only this page but all of them:
+
+![Language In German](https://github.com/willsephton/devops/assets/115091926/9a2b544f-37eb-41b0-a181-4c7cd886db05)
+
+Finally, if you want to change the language again, press the 'Change Language' button again, or above its written as 'Sprache ändern'. This will then take you to the change language page again, however, this time the language of that page will be in German:
+
+![Language Changed in Different Language](https://github.com/willsephton/devops/assets/115091926/2ba73678-b45a-48f3-aa42-c1011644f308)
