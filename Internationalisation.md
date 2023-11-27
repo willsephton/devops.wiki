@@ -60,7 +60,7 @@ After this, it is time to add the functionality to a JSP page:
 
 To localize a JSP page we use JSTL in combination with the resource bundles, in order to make use of them we use the prefix 'fmt' shown above and the `<fmt:setBundle>` tag to set the resource bundle. Because our resource bundle file is messages.properties, thus, we set the value of basename attribute as messages.
 
-We can then access the cookie value by using the expression `cookie['lang'].value` (in the HTML tag). Allowing the page to use that value as the preferred locale.
+We can then access the cookie value by using the expression `cookie['lang'].value` (in the `<fmt:setLocale>` and the `<html>` tags). Allowing the page to use that value as the preferred locale.
 
 Finally, we then use `<fmt:message>` tag to refer to the defined key in our properties file, calling the key-value pair using the 'key' attribute. As shown below:
 
