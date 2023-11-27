@@ -7,3 +7,8 @@ Within this wiki, is various documentation that can be used by both users and de
 * [Licensing](https://github.com/willsephton/devops/wiki/Licensing)
 * [Markers](https://github.com/willsephton/devops/wiki/Markers)
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
+
+
+# Updates to Page
+
+1. Kyle Roberts created the page and added information up to the 'Team Roles' section on the 27/11/2023
