@@ -39,3 +39,9 @@ Above was a guide on how to change the language when running the application, be
 # Developers Guide
 
 ### Code that Allows i18n to Work
+
+Firstly, a developer needs to know how the backend works before knowing how the frontend works, below is how the MapApplication Java page (which initialises the entire application) calls the Java code from CookieLocaleFilter page, to enabled the frontend to use the languages. This can be seen below:
+
+![Map Application Java Page](https://github.com/willsephton/devops/assets/115091926/6888b4af-50fa-4823-988c-d5a8d0ce0110)
+
+As you can see from the highlighted section above, to make sure that the application can uses a Servlet Component Scan, which is an action performed by spring to search for components that can used across the web application. In this case, it is used to search for the component in folder used to locate the CookieLocaleFilter java page, to find this page.
