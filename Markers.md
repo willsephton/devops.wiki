@@ -14,3 +14,8 @@ A marker within our application uses a custom image to display the location on t
 ### How to Delete Markers
 
 ### How to Modify Markers
+
+
+# Updates to Page
+
+1. Kyle Roberts created the page and added the basic structure of the page up to the 'How to Modify Markers' section on the 27/11/2023
