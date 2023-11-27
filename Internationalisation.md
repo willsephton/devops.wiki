@@ -37,3 +37,5 @@ Finally, if you want to change the language again, press the 'Change Language' b
 Above was a guide on how to change the language when running the application, below this is documentation for a developer should they wish to make any changes to the code or how it works. 
 
 # Developers Guide
+
+### Code that Allows i18n to Work
