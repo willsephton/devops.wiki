@@ -39,4 +39,4 @@ Group Work Flow:
 
 # Updates to Page
 
-1. Kyle Roberts created the page and added information up to the 'Team Roles' section on the 27/11/2023
+1. Kyle Roberts created the page and added information up to the 'Group Work Flow' section on the 27/11/2023
