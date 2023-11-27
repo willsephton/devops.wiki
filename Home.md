@@ -8,6 +8,14 @@ Within this wiki, is various documentation that can be used by both users and de
 * [Markers](https://github.com/willsephton/devops/wiki/Markers)
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
 
+### Team Roles
+* Iona Pitt - Back End
+* Kyle Roberts - Client Side
+* William Sephton - Back End
+* Quinn Toye - Client Side
+* Blaise Tyree - Back End
+
+
 
 # Updates to Page
 
