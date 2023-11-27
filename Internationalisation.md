@@ -65,3 +65,7 @@ We can then access the cookie value by using the expression `cookie['lang'].valu
 Finally, we then use `<fmt:message>` tag to refer to the defined key in our properties file, calling the key-value pair using the 'key' attribute. As shown below:
 
 ![How to use the values from the message properties in webpage](https://github.com/willsephton/devops/assets/115091926/9a2bb826-27f1-4bfb-8f2c-af82f0affec7)
+
+If you are planning on creating a new page, I would suggest checking the message property files for any message labels that already exist and making use of them, before adding your own labels. This is to not only save storage space but also reduce the risk of duplication, which may cause issues within the application.
+
+### Class Diagram
