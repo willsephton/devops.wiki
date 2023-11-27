@@ -1,6 +1,6 @@
 Welcome to the Insert Team Name Here devops wiki!!!
 
-Within this wiki, is various documentation that can be used by both users and developers, to aid in using the application. This documentation can be found below:
+Within this wiki, is various documentation that can be used by both users and developers, to aid in using our developed web application. This documentation can be found below:
 
 ### Contents
 * [Home](https://github.com/willsephton/devops/wiki)
