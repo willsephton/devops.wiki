@@ -33,7 +33,7 @@ Security:
 - Fail2Ban has been installed on the VM to stop brute forcing into the VM through SSH
 
 Group Work Flow: 
-- Meetings every Sunday and Monday to review progress and help each other out with any errors.
+- Meetings every Monday and Thursday to review progress and help each other out with any errors.
 
 # Updates to Page
 
