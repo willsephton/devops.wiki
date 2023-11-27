@@ -1,4 +1,7 @@
-[Home](https://github.com/willsephton/devops/wiki/Insert-Team-Name-Here-%E2%80%90-Home) - i18n functionality created and implemented by Kyle Roberts, documentation first added 27/11/2023 and complete on DD/MM/YYYY by Kyle Roberts
+[Home](https://github.com/willsephton/devops/wiki/Insert-Team-Name-Here-%E2%80%90-Home) - i18n functionality created and implemented by Kyle Roberts, documentation first added on 27/11/2023 by Kyle Roberts and complete on DD/MM/YYYY by Kyle Roberts
+
+Authors:
+Kyle Roberts
 
 # What is i18n
 Internationalization (i18n) is the process of designing and developing software so it can be adapted for users of different cultures and languages.
