@@ -1,4 +1,4 @@
-[Home](https://github.com/willsephton/devops/wiki/Insert-Team-Name-Here-%E2%80%90-Home)
+[Home](https://github.com/willsephton/devops/wiki/Insert-Team-Name-Here-%E2%80%90-Home) - Map Marker functionality created and implemented by Kyle Roberts
 
 # What is a Marker
 A marker identifies a location on the map. 
