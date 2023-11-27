@@ -11,11 +11,11 @@ Within this wiki, is various documentation that can be used by both users and de
 ### Team Roles
 | Name    | Role (Client/Back) |
 | -------- | ------- |
-| Kyle Roberts  | Clientside    |
-| Quinn Toye | Clientside     |
+| Kyle Roberts  | Clientside, Documentation    |
+| Quinn Toye | Clientside, Documentation     |
 | Iona Pitt    | Backend, Documentation & Organisation    |
-| Blaise Tyree    | Backend    |
-| William Sephton  | Backend    |
+| Blaise Tyree    | Backend, Documentation    |
+| William Sephton  | Backend, Documentation    |
 
 ### List of Technologies Being Used In DevOps Project
 - Hosting: Azure VM
