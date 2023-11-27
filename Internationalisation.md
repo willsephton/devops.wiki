@@ -6,7 +6,7 @@ Internationalization (i18n) is the process of designing and developing software 
 # User Guide
 ### How to Change Language
 
-To change language, you would need to navigate to the homepage of the Insert Team Name Here Application, you then press the 'Change Language' button:
+To change language, you would need to navigate to the homepage of the Insert Team Name Here Application, you then press the 'Change Language' button in the NavBar:
 
 ![Choose Language Button](https://github.com/willsephton/devops/assets/115091926/2574ed58-793e-4a3d-a3bd-2fdddb7baf45)
 
