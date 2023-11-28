@@ -95,6 +95,9 @@ Finally, if you click the Map Point on the map, a pop will be displayed, giving 
 
 ![Map with points](https://github.com/willsephton/devops/assets/115091926/1755ebb1-b684-4bd9-8911-a4ab6cd136aa)
 
+# Developers Guide
+
+
 # Updates to Page
 
 1. Kyle Roberts created the page and added the basic structure of the page up to the 'How to Modify Markers' section on the 27/11/2023
