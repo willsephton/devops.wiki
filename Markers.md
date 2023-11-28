@@ -12,9 +12,9 @@ A marker within our application uses a custom image to display the location on t
 ### Open map upon start up
 To open the map upon start up, a user would need to navigate to the homepage of the Insert Team Name Here Application, you then click the dropdown 'Map' button in the NavBar, which will give two options 'Open map' and 'Add/Edit Markers', click the 'Open Map' option and the initial page as of 28/11/2023 will be shown:
 
-![Open Map Page](https://github.com/willsephton/devops/assets/115091926/84d6bd75-4383-46a0-8c4c-f350742750f7)
-
 ![NavBar Map Dropdown](https://github.com/willsephton/devops/assets/115091926/4739b9f6-e8e6-46ac-9da6-ad0808abdeaa)
+
+![Open Map Page](https://github.com/willsephton/devops/assets/115091926/84d6bd75-4383-46a0-8c4c-f350742750f7)
 
 As you can see, there is currently 1 marker point sat on the map, which is currently hard coded in (28/11/2023). To view and edit this point, please see below.
 
