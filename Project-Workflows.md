@@ -7,6 +7,8 @@ Authors:
 
 ### Kanban Board
 
+To view the team Kanban board, this can be navigated too in the Github by Selecting Projects -> Devops or using this link [Kanban Board](https://github.com/users/willsephton/projects/1)
+
 ### Sprint Review Meetings
 
 ### Direct Messaging Application
