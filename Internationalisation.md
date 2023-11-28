@@ -57,7 +57,7 @@ After this, a resource bundle is created as a properties file which contain key-
 
 ![Message Property Files](https://github.com/willsephton/devops/assets/115091926/62b6009d-0d13-4ae8-897c-51e1e3091936)
 
-You then need to create the page in order to access the functionality in the front end. I called the page to a user to change language - changeLocaleSping.jsp, not only this but the page needs to be called in the PageController.java file in org.solent.spring.map.controller folder structure, as shown below:
+You then need to create the page in order to access the functionality in the front end. I called the page to enable a user to change language - changeLocaleSping.jsp, not only this but the page needs to be called in the PageController.java file in org.solent.spring.map.controller folder structure, as shown below:
 
 ![Page Controller Page](https://github.com/willsephton/devops/assets/115091926/86782725-711d-46c6-afe0-4e8366b4a499)
 
