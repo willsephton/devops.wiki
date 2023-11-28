@@ -97,6 +97,11 @@ Finally, if you click the Map Point on the map, a pop will be displayed, giving 
 
 # Developers Guide
 ### Code that allows the Marker functionality to work
+Below is the folder structure and the files highlighted, that are pertinent to the map marker functionality.
+
+![Folder structure](https://github.com/willsephton/devops/assets/115091926/613728e4-cf78-4028-94e2-1fed96132ba8)
+
+First we will start at the bottom of the structure on the MapPoint.java page. 
 
 ### Class Diagram
 
