@@ -14,6 +14,8 @@ To open the map upon start up, a user would need to navigate to the homepage of 
 
 ![Open Map Page](https://github.com/willsephton/devops/assets/115091926/84d6bd75-4383-46a0-8c4c-f350742750f7)
 
+![NavBar Map Dropdown](https://github.com/willsephton/devops/assets/115091926/4739b9f6-e8e6-46ac-9da6-ad0808abdeaa)
+
 As you can see, there is currently 1 marker point sat on the map, which is currently hard coded in (28/11/2023). To view and edit this point, please see below.
 
 ### How to Add Markers
@@ -59,9 +61,39 @@ For Example, to convert 39° 25' 30" to decimal degrees
 
 ### How to Modify Markers
 
+To modify a point, it follows a rather similar process to adding a point, however, you click the 'Modify Point' button to the right of the point in a list. 
+
+![Add Edit Page Added Markers cpoy](https://github.com/willsephton/devops/assets/115091926/6b4bf6a8-f8bc-4aa6-86e9-13feebe326e8)
+
+This will then take you to the same page as the Add Point button, with the only difference being that the inputs are auto-filled ready to be edited.
+
+![Modify Point Edit Page](https://github.com/willsephton/devops/assets/115091926/0b9accee-34e3-4cdb-9de6-ef1bf785e745)
+
+Once you have updated the information you want to update, press the 'Modify/Create Button' at the bottom of the input fields. In the example below, I have changed the longitude for both Goodison Park and Titanic Belfast as I forgot to add the `-` sign to them and slightly changed the description of Fratton Park 
+
+![Point List Modified, last 2 points had incorrect cooridnates](https://github.com/willsephton/devops/assets/115091926/8f4403b8-d204-42e7-a2aa-40c2f54eceb3)
+
 ### How to Delete Markers
 
+Deleting a marker is simple, all that is required is for a user too to click the 'Delete Point' button on the right of the point they wish to delete.
+
+![Point List Modified, last 2 points had incorrect cooridnates copy](https://github.com/willsephton/devops/assets/115091926/749060d4-c2b8-4fb2-8768-d4c2e873bb7f)
+
+As you can see below, I opted to delete Goodison Park from my points list, this change is then reflected in the points list:
+
+![Points list 1 deleted](https://github.com/willsephton/devops/assets/115091926/e7ffbb24-f771-472d-b7b7-a46250ffc70a)
+
 ### View Added Markers on Map
+
+Finally, to view your markers you have added and inputted on the map, click the 'Open Map' button on the 'Map' button in the NavBar, this will then take you to the Map page, but this time it will have the points you have added to the points list:
+
+![Map with points](https://github.com/willsephton/devops/assets/115091926/a6aa954d-b208-4880-826f-98e8e90c4106)
+
+This map has been expanded out using the zoom controls in the top left of the map page, alternatively you could use the scroller on a mouse to do so.
+
+Finally, if you click the Map Point on the map, a pop will be displayed, giving you the details of everything you have just added to the points list:
+
+![Map with points](https://github.com/willsephton/devops/assets/115091926/1755ebb1-b684-4bd9-8911-a4ab6cd136aa)
 
 # Updates to Page
 
