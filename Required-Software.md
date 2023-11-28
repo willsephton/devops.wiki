@@ -20,3 +20,5 @@ Authors:
 * Map is integrated using leaflet and OpenStreetMaps
 
 * The REST API will be created using spring to allow the use of stubs which will let us work collaboratively without having the code completed
+
+* IDE: There is a choice between either Netbeans or Eclipse, this is down to personal preference.
