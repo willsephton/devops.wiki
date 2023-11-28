@@ -10,11 +10,13 @@ A marker within our application uses a custom image to display the location on t
 
 # User Guide 
 ### How to Add Markers
+To add a marker, the user needs to 
 
 ### How to Delete Markers
 
 ### How to Modify Markers
 
+### View Markers on Map
 
 # Updates to Page
 
