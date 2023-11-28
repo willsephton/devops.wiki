@@ -96,7 +96,9 @@ Finally, if you click the Map Point on the map, a pop will be displayed, giving 
 ![Map with points](https://github.com/willsephton/devops/assets/115091926/1755ebb1-b684-4bd9-8911-a4ab6cd136aa)
 
 # Developers Guide
+### Code that allows the Marker functionality to work
 
+# Class Diagram
 
 # Updates to Page
 
