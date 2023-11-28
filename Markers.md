@@ -29,16 +29,19 @@ Clicking this button will take you to the view modify page, where it will allow 
 
 ![Add map Point Map](https://github.com/willsephton/devops/assets/115091926/4eca2c44-739c-4a3d-9cd2-a15e56074c98)
 
-As you can see above, there are 5 editable fields for a user to input the required information, these are; Name, Description, Category, Latitude and Longitude. The ID field, is not editable as it needs to auto-increment for every marker added to the application. Once the user has inputted the required information. Click the Modify/Create Button to add the point to list and to the map.
+As you can see above, there are 5 editable fields for a user to input the required information, these are; Name, Description, Category, Latitude and Longitude. The ID field, is not editable as it needs to auto-increment for every marker added to the application. Once the user has inputted the required information. Click the Modify/Create Button to add the point to list and to the map. Below is new map points added to the points list:
+
+![Add Edit Page Added Markers](https://github.com/willsephton/devops/assets/115091926/e3de47d8-0b16-4d25-8746-f9816c06021c)
+
 
 A user should note that the coordinates need to be inputted as Decimal Degrees (DD). So the Capital for Oslo with coordinates: 59.9139° N, 10.7522° E would need to be inputted as 59.9139 and 10.7522, respectively. Whereas Rio De Janeiro with coordinates: 22.9068° S, 43.1729° W would need to be inputted as -22.9068 and -43.1729, respectively. 
 
 The for this is a positive latitude in DD would have the North symbol N, where as a negative latitude would have the South symbol S. 
 Positive longitude in DD would have the East symbol E, where as the negative longitude would have the West symbol W.
 
-To convert from Degree, Minute, Seconds is also quite easy. Consider the latitude value 39° 25' 30". This value needs to be converted to use it in Strater. There are 60 minutes in one degree and 3600 seconds in one degree. To convert minutes and seconds to decimal degrees, divide minutes by 60, divide seconds by 3600, and then add the results to obtain the decimal equivalent. Use the following formula to make the conversion:
+To convert from Degree, Minute, Seconds is also quite easy. Consider the latitude value 39° 25' 30". This value needs to be converted to use it in Strater. There are 60 minutes in one degree and 3600 seconds in one degree. To convert minutes and seconds to DD, divide minutes by 60, divide seconds by 3600, and then add the results to obtain the decimal equivalent. Use the following formula to make the conversion:
 
-Decimal degrees = Degrees + (Minutes/60) + (Seconds/3600)
+DD = Degrees + (Minutes/60) + (Seconds/3600)
 
 For Example, to convert 39° 25' 30" to decimal degrees
 
