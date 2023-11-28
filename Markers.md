@@ -98,3 +98,4 @@ Finally, if you click the Map Point on the map, a pop will be displayed, giving 
 # Updates to Page
 
 1. Kyle Roberts created the page and added the basic structure of the page up to the 'How to Modify Markers' section on the 27/11/2023
+2. Kyle Roberts completed the user guide section on the 28/11/2023
