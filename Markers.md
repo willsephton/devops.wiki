@@ -9,14 +9,56 @@ A marker identifies a location on the map.
 A marker within our application uses a custom image to display the location on the map which, a user has inputted by using the Add Marker functionality displayed below. It can also be referred to as an "icon" or "Point of Interest"
 
 # User Guide 
-### How to Add Markers
-To add a marker, a user would need to navigate to the homepage of the Insert Team Name Here Application, you then click the dropdown 'Map' button in the NavBar, which will give two options 'Open map' and 'Add/Modify Markers':
+### Open map upon start up
+To open the map upon start up, a user would need to navigate to the homepage of the Insert Team Name Here Application, you then click the dropdown 'Map' button in the NavBar, which will give two options 'Open map' and 'Add/Edit Markers', click the 'Open Map' option and the initial page as of 28/11/2023 will be shown:
 
-### How to Delete Markers
+![Open Map Page](https://github.com/willsephton/devops/assets/115091926/84d6bd75-4383-46a0-8c4c-f350742750f7)
+
+As you can see, there is currently 1 marker point sat on the map, which is currently hard coded in (28/11/2023). To view and edit this point, please see below.
+
+### How to Add Markers
+To add a marker, a user would need to navigate to the homepage of the Insert Team Name Here Application, you then click the dropdown 'Map' button in the NavBar, which will give two options 'Open map' and 'Add/Edit Markers', click the 'Add/Edit Marker' option and the initial page will be shown:
+
+![Add Edit Page Upon StartUp](https://github.com/willsephton/devops/assets/115091926/5b8e9a31-a344-447c-97cd-6657a60726d5)
+
+As shown above, this is the initial Points List that is currently shown upon start up (28/11/2023) with the one marker point on the list, shown in the screenshot above. As you can see there are three options on the page; 'Add Point', 'Modify Point' and 'Delete Point'. For the section of this tutorial we will be focusing on the 'Add Point' button, circled below:
+
+![Add Edit Page Upon StartUp Copy](https://github.com/willsephton/devops/assets/115091926/ab21f63e-9074-4e39-804f-5a18f215b625)
+
+Clicking this button will take you to the view modify page, where it will allow you to add a new point to the application for a user to view. This form can be seen below:
+
+![Add map Point Map](https://github.com/willsephton/devops/assets/115091926/4eca2c44-739c-4a3d-9cd2-a15e56074c98)
+
+As you can see above, there are 5 editable fields for a user to input the required information, these are; Name, Description, Category, Latitude and Longitude. The ID field, is not editable as it needs to auto-increment for every marker added to the application. Once the user has inputted the required information. Click the Modify/Create Button to add the point to list and to the map.
+
+A user should note that the coordinates need to be inputted as Decimal Degrees (DD). So the Capital for Oslo with coordinates: 59.9139° N, 10.7522° E would need to be inputted as 59.9139 and 10.7522, respectively. Whereas Rio De Janeiro with coordinates: 22.9068° S, 43.1729° W would need to be inputted as -22.9068 and -43.1729, respectively. 
+
+The for this is a positive latitude in DD would have the North symbol N, where as a negative latitude would have the South symbol S. 
+Positive longitude in DD would have the East symbol E, where as the negative longitude would have the West symbol W.
+
+To convert from Degree, Minute, Seconds is also quite easy. Consider the latitude value 39° 25' 30". This value needs to be converted to use it in Strater. There are 60 minutes in one degree and 3600 seconds in one degree. To convert minutes and seconds to decimal degrees, divide minutes by 60, divide seconds by 3600, and then add the results to obtain the decimal equivalent. Use the following formula to make the conversion:
+
+Decimal degrees = Degrees + (Minutes/60) + (Seconds/3600)
+
+For Example, to convert 39° 25' 30" to decimal degrees
+
+1. First, convert minutes and seconds to their degree equivalents and add the results
+    25'/60 = 0.4167°
+    30"/3600 = .0083°
+    and 0.4167° + 0.0083° = 0.425°
+
+2. Then, add this number to the number of degrees.
+    39° + 0.425° = 39.425°
+
+3. So, the final result is:
+    39° 25' 30" = 39.425°
+
 
 ### How to Modify Markers
 
-### View Markers on Map
+### How to Delete Markers
+
+### View Added Markers on Map
 
 # Updates to Page
 
