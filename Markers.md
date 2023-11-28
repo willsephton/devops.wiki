@@ -98,7 +98,7 @@ Finally, if you click the Map Point on the map, a pop will be displayed, giving 
 # Developers Guide
 ### Code that allows the Marker functionality to work
 
-# Class Diagram
+### Class Diagram
 
 # Updates to Page
 
