@@ -10,7 +10,7 @@ A marker within our application uses a custom image to display the location on t
 
 # User Guide 
 ### How to Add Markers
-To add a marker, the user needs to 
+To add a marker, a user would need to navigate to the homepage of the Insert Team Name Here Application, you then click the dropdown 'Map' button in the NavBar, which will give two options 'Open map' and 'Add/Modify Markers':
 
 ### How to Delete Markers
 
