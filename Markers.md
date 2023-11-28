@@ -93,7 +93,7 @@ This map has been expanded out using the zoom controls in the top left of the ma
 
 Finally, if you click the Map Point on the map, a pop will be displayed, giving you the details of everything you have just added to the points list:
 
-![Map with points](https://github.com/willsephton/devops/assets/115091926/1755ebb1-b684-4bd9-8911-a4ab6cd136aa)
+![Marker description when clicked on](https://github.com/willsephton/devops/assets/115091926/8924ed28-5ed9-4f12-88b7-69b3fd64b34f)
 
 # Developers Guide
 ### Code that allows the Marker functionality to work
