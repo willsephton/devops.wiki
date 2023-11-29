@@ -7,6 +7,7 @@ Within this wiki, is various documentation that can be used by both users and de
 * [Internationalisation](https://github.com/willsephton/devops/wiki/Internationalisation)
 * [Licensing](https://github.com/willsephton/devops/wiki/Licensing)
 * [Markers](https://github.com/willsephton/devops/wiki/Markers)
+* [Security with Nginx and Letsencrypt](https://github.com/willsephton/devops/wiki/Security-with-Nginx-and-Letsencrypt)
 * [Project Workflow](https://github.com/willsephton/devops/wiki/Project-Workflows)
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
 
@@ -21,14 +22,14 @@ Within this wiki, is various documentation that can be used by both users and de
 
 ### List of Technologies Being Used In DevOps Project
 - Hosting: Azure VM
-- Database: MySql
+- Database: MySQL
 - Languages: Java, HTML, CSS, JS
 - Complier: Springboot, Maven, and Jetty
 
 - Collaboration between the team through Discord (for voice) and GitHub (for code)
 - Deployment of the website will be carried out using Docker containers and a Jetty bridge to allow WAR files to be deployed without hard coding them onto the VM every time
-- Map is integrated using leaflet and OpenStreetMaps
-- The REST API will be created using spring to allow the use of stubs which will let us work collaboratively without having the code completed
+- Map is integrated using Leaflet and OpenStreetMaps
+- The REST API will be created using Spring to allow the use of stubs, which will let us work collaboratively without having the code completed
 
 Security:
 - A hashing algorithm will be used in between the database and the web application.
@@ -39,5 +40,6 @@ Group Work Flow:
 
 # Updates to Page
 
-1. Will Sephton Created the page 23/11/2023
-2. Kyle Roberts added information up to the 'Group Work Flow' section on the 27/11/2023
+1. Will Sephton created the page - 23/11/2023
+2. Kyle Roberts added information up to the 'Group Work Flow' section - 27/11/2023
+3. Iona Pitt corrected typos and spelling errors - 29/11/2023
