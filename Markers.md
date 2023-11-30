@@ -419,7 +419,7 @@ Next is the PointListJSP jsp page, which allows a user to user to view all the p
 As shown above, this basically pulls all the markers calling the MapPoint class and shows the user all the points in a list, with all the information relevant to a specific marker. It then takes the ID for each point and allows a user to click a button to either delete the marker, or takes them to the viewModifyPointJSP page that either loads a blank form or all the information needed to the user can change values of the point. 
 
 
-  ` <form action="./viewModifyPoint" method="POST">
+    <form action="./viewModifyPoint" method="POST">
 				<table class="table">
 					<thead>
 						<tr>
@@ -427,7 +427,6 @@ As shown above, this basically pulls all the markers calling the MapPoint class 
 							<th><fmt:message key="label.value" /></th>
 						</tr>
 					</thead>
-
 					<tbody>
 						<tr>
 							<td><fmt:message key="label.id" /></td>
@@ -482,7 +481,8 @@ As shown above, this basically pulls all the markers calling the MapPoint class 
                <input type="hidden" name="pointId" value="${mapPoint.id}" />
                 <input type="hidden" name="action" value="updatePointPhoto">
                <button class="btn" type="submit" ><fmt:message key="label.updatePhoto" /></button>
-           </form> `
+           </form>
+
 
 ### Class Diagram
 
