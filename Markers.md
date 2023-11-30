@@ -483,6 +483,7 @@ As shown above, this basically pulls all the markers calling the MapPoint class 
                <button class="btn" type="submit" ><fmt:message key="label.updatePhoto" /></button>
            </form>
 
+Above is two forms on for adding or modifying a marker and one for inserting a photo into the application. All call the mapPoint information which is accessed from clicking the Add Point of Modify Point buttons on the pointsList.
 
 ### Class Diagram
 
