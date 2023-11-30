@@ -491,3 +491,4 @@ Above is two forms on for adding or modifying a marker and one for inserting a p
 
 1. Kyle Roberts created the page and added the basic structure of the page up to the 'How to Modify Markers' section on the 27/11/2023
 2. Kyle Roberts completed the user guide section on the 28/11/2023
+3. Kyle Roberts added further information on the code that allows the map and map marker to function on the 30/11/2023
