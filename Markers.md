@@ -101,8 +101,109 @@ Below is the folder structure and the files highlighted, that are pertinent to t
 
 ![Folder structure](https://github.com/willsephton/devops/assets/115091926/613728e4-cf78-4028-94e2-1fed96132ba8)
 
-First we will start at the bottom of the structure on the MapPoint.java page. 
+First we will start at the bottom of the structure on the MapPoint.java page. As you can see this is stored in folder structure org.solent.spring.map.model. Below is the java code (as of 30/11/2023) stored in the MapPoint class:
 
+    @Entity
+    public class MapPoint {
+        @Id
+        @GeneratedValue
+        private Long id;
+        private String name;
+        private String description;
+        private String category;
+        private double lat;
+        private double lng;
+        private String photoUrl;
+
+
+        @SuppressWarnings("unused")
+        public MapPoint()
+        {
+        }
+
+        public MapPoint(String name, String description, String category, double lat, double lng){
+            this.name = name;
+            this.description = description;
+            this.category = category;
+            this.lat = lat;
+            this.lng = lng;
+        }
+
+        public Long getId() {
+            return id;
+        }
+
+        public void setId(Long id) {
+            this.id = id;
+        }
+
+        public String getName() {
+            return name;
+        }
+
+        public void setName(String name) {
+            this.name = name;
+        }
+
+        public String getCategory(){
+            return category;
+        }
+
+        public void setCategory(String category){
+            this.category = category;
+        }
+
+        public String getDescription() {
+            return description;
+        }
+
+        public void setDescription(String description) {
+            this.description = description;
+        }
+
+        public double getLat() {
+            return lat;
+        }
+
+        public void setLat(double lat) {
+            this.lat = lat;
+        }
+
+        public double getLng() {
+            return lng;
+        }
+
+        public void setLng(double lng) {
+            this.lng = lng;
+        }
+
+        public String getPhotoUrl() {
+            return photoUrl;
+	}
+
+	public void setPhotoUrl(String photoUrl) {
+	    this.photoUrl = photoUrl;
+	}
+
+        @Override
+        public String toString() {
+            return "Map point: {" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", description='" + description + '\'' +
+                ", category='" + category + '\'' +
+                ", lat=" + lat +
+                ", lng=" + lng +
+                ", photo=" + photoUrl +
+                '}';
+        }
+    }
+
+Above is a class that is the applications dynamic data structure, that is independent of the UI and directly manages the data, logic and rules of the application. It stores all the information that is pertinent to a Map Marker and includes; The ID, the Name, the Description, the Category, the Latitude, the Longitude and the photo URL.
+
+As you can see, it is full of getter and setter methods that allows a developer to call these public methods, to retrieve information for adding, modifying, deleting and selecting a marker.
+
+Next is the Page Controller which stores the  
 ### Class Diagram
 
 # Updates to Page
