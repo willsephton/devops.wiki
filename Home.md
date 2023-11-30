@@ -1,4 +1,4 @@
-Welcome to the Insert Team Name Here devops wiki!!!
+Welcome to the Insert Team Name Here DevOps Wiki.
 
 Within this wiki, is various documentation that can be used by both users and developers, to aid in using our developed web application. This documentation can be found below:
 
@@ -43,3 +43,4 @@ Group Work Flow:
 1. Will Sephton created the page - 23/11/2023
 2. Kyle Roberts added information up to the 'Group Work Flow' section - 27/11/2023
 3. Iona Pitt corrected typos and spelling errors - 29/11/2023
+4. Iona Pitt added links to 'MySQL' and 'Security with Nginx and Letsencrypt' pages - 30/11/2023
