@@ -1,4 +1,4 @@
-[Home](https://github.com/willsephton/devops/wiki/Insert-Team-Name-Here-%E2%80%90-Home)
+[Home](https://github.com/willsephton/devops/wiki)
 
 Authors:
 * Iona Pitt
