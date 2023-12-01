@@ -4,7 +4,7 @@ Authors:
 * Quinn Toye
 
 
-# What is a Mobile View
+# What is a Mobile View?
 
 Due to the mass variety of smart devices today, from desktop computers to smartphones, each with their own aspect ratios and resolutions, web applications need to be adaptable.
 
@@ -22,3 +22,5 @@ From a user perspective, handling viewpoint changes should require no effort wha
 
 # Updates to Page
 
+Quinn Toye completed 'What is a Mobile View ?' section - 01/12/2023
+Quinn Toye added background information to 'User Guide' section (images to follow) - 01/12/2023
