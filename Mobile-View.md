@@ -20,6 +20,11 @@ From a user perspective, handling viewpoint changes should require no effort wha
 
 # Developers Guide
 
+The styling of the page was mostly facilitated through the use of Bootstrap (a CSS framework for the development of responsive web pages) which made the creation of the mobile view quite simple. 
+
+
+
+
 # Updates to Page
 
 Quinn Toye completed 'What is a Mobile View ?' section - 01/12/2023
