@@ -22,10 +22,20 @@ From a user perspective, handling viewpoint changes should require no effort wha
 
 The styling of the page was mostly facilitated through the use of Bootstrap (a CSS framework for the development of responsive web pages) which made the creation of the mobile view quite simple. 
 
+Below is an HTML code snippet that was inserted into the head of each JSP.
+
+`<meta name="viewport" content="width=device-width, initial-scale=1" />`
+
+This meta viewpoint tag automatically sets the page width to the value of `device-width` which is 100vww (100% of the viewpoint width). The value `intital-scale` controls the zoom of the page. The default value is 1, but it can be set anywhere from 0.1-10 (negative values are dropped).
+
+Despite this taking care of a lot of the size changes, there are some elements which need to extra changes added to them. Specifically in this case, the table to display map points and users in the `PointsListJSP.jsp` and `user.jsp` pages respectively.
+
+
 
 
 
 # Updates to Page
 
 Quinn Toye completed 'What is a Mobile View ?' section - 01/12/2023
-Quinn Toye added background information to 'User Guide' section (images to follow) - 01/12/2023
+Quinn Toye added background information to 'User Guide' section (incomplete - images to follow) - 01/12/2023
+Quinn Toye added background information and some code snippets to to 'Developers Guide' (incomplete - further code snippets and explanations needed) 01/12/2023
