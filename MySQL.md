@@ -1,7 +1,8 @@
 [Home](https://github.com/willsephton/devops/wiki/Insert-Team-Name-Here-%E2%80%90-Home)
 
 Authors
-* Iona Pitt, William Sephton
+* Iona Pitt
+* William Sephton
 
 # Use of MySQL
 
