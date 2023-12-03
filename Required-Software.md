@@ -2,6 +2,7 @@
 
 Authors:
 * Kyle Roberts
+* Iona Pitt
 
 # Software Required for Development
 
