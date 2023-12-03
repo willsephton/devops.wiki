@@ -10,7 +10,7 @@ Through the use of Docker-Compose, these individual containers are able to be ra
 
 # User Guide
 Ensure Docker dameon is downloaded and running before trying to build the containers.
-### How to run the web application locally.
+### How to run the web application locally:
 
 Ensure that Java 11 is being used with your Maven installation.
 
@@ -39,8 +39,18 @@ Ensure that Java 11 is being used with your Maven installation.
 7. Enter "localhost:8080" into your browser and enjoy the app!
 ![Application landing page](https://github.com/willsephton/devops/assets/91948192/ff204df2-bec9-4416-9f52-9a62d8112fc2)
 
+### How to run the web application on an Azure VM:
 
+1. Install Maven 3.6.3 and Java 11.
 
+2. Install Docker and docker-compose.
+
+3. Clone this github repo onto the VM.
+
+4. "mvn clean install", "sudo docker-compose -f docker-compose-deploy.yml build", "sudo docker-compose -f docker-compose-deploy.yml up -d", "mvn cargo:deploy"
+
+5. Connect to the app on "DNS Name or IP address"port :8080.
+  
 
 
 # Updates to Page
