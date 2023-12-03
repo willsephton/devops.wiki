@@ -10,9 +10,10 @@ Within this wiki, is various documentation that can be used by both users and de
 * [Markers](https://github.com/willsephton/devops/wiki/Markers)
 * [Mobile View](https://github.com/willsephton/devops/wiki/Mobile-View)
 * [MySQL](https://github.com/willsephton/devops/wiki/MySQL)
-* [Security with Nginx and Letsencrypt](https://github.com/willsephton/devops/wiki/Security-with-Nginx-and-Letsencrypt)
 * [Prometheus](https://github.com/willsephton/devops/wiki/Prometheus)
+* [Security with Nginx and Letsencrypt](https://github.com/willsephton/devops/wiki/Security-with-Nginx-and-Letsencrypt)
 * [Selenium](https://github.com/willsephton/devops/wiki/Selenium)
+
 * [Project Workflow](https://github.com/willsephton/devops/wiki/Project-Workflows)
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
 
@@ -21,7 +22,7 @@ Within this wiki, is various documentation that can be used by both users and de
 | -------- | ------- |
 | Kyle Roberts  | Clientside, Documentation    |
 | Quinn Toye | Clientside, Documentation     |
-| Iona Pitt    | Backend, Documentation & Organisation    |
+| Iona Pitt    | Backend, Documentation & GitHub repo Organisation    |
 | Blaise Tyree    | Backend, Documentation    |
 | William Sephton  | Backend, Documentation    |
 
@@ -53,4 +54,4 @@ Group Work Flow:
 2. Kyle Roberts added information up to the 'Group Work Flow' section - 27/11/2023
 3. Iona Pitt corrected typos and spelling errors - 29/11/2023
 4. Iona Pitt added links to 'MySQL' and 'Security with Nginx and Let's Encrypt' pages - 30/11/2023
-5. Iona Pitt added links to 'Docker', 'Prometheus' and 'Selenium' pages. Also updated used technologies throughout the project - 03/12/2023
+5. Iona Pitt added links to 'Docker', 'Prometheus' and 'Selenium' pages. Also updated technologies used throughout the project - 03/12/2023
