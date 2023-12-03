@@ -4,11 +4,15 @@ Within this wiki, is various documentation that can be used by both users and de
 
 ### Contents
 * [Home](https://github.com/willsephton/devops/wiki)
+* [Docker](https://github.com/willsephton/devops/wiki/Docker)
 * [Internationalisation](https://github.com/willsephton/devops/wiki/Internationalisation)
 * [Licensing](https://github.com/willsephton/devops/wiki/Licensing)
 * [Markers](https://github.com/willsephton/devops/wiki/Markers)
 * [Mobile View](https://github.com/willsephton/devops/wiki/Mobile-View)
+* [MySQL](https://github.com/willsephton/devops/wiki/MySQL)
 * [Security with Nginx and Letsencrypt](https://github.com/willsephton/devops/wiki/Security-with-Nginx-and-Letsencrypt)
+* [Prometheus](https://github.com/willsephton/devops/wiki/Prometheus)
+* [Selenium](https://github.com/willsephton/devops/wiki/Selenium)
 * [Project Workflow](https://github.com/willsephton/devops/wiki/Project-Workflows)
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
 
@@ -22,10 +26,14 @@ Within this wiki, is various documentation that can be used by both users and de
 | William Sephton  | Backend, Documentation    |
 
 ### List of Technologies Being Used In DevOps Project
-- Hosting: Azure VM
+- Hosting: Microsoft Azure Ubuntu 22.04 Virtual Machine
 - Database: MySQL
 - Languages: Java, HTML, CSS, JS
 - Complier: Springboot, Maven, and Jetty
+- Security: Nginx, Let's Encrypt, Certbot
+- Containers: Docker
+- Database Monitoring: Prometheus
+- Testing: Selenium
 
 - Collaboration between the team through Discord (for voice) and GitHub (for code)
 - Deployment of the website will be carried out using Docker containers and a Jetty bridge to allow WAR files to be deployed without hard coding them onto the VM every time
@@ -44,4 +52,5 @@ Group Work Flow:
 1. Will Sephton created the page - 23/11/2023
 2. Kyle Roberts added information up to the 'Group Work Flow' section - 27/11/2023
 3. Iona Pitt corrected typos and spelling errors - 29/11/2023
-4. Iona Pitt added links to 'MySQL' and 'Security with Nginx and Letsencrypt' pages - 30/11/2023
+4. Iona Pitt added links to 'MySQL' and 'Security with Nginx and Let's Encrypt' pages - 30/11/2023
+5. Iona Pitt added links to 'Docker', 'Prometheus' and 'Selenium' pages. Also updated used technologies throughout the project - 03/12/2023
