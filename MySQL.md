@@ -23,7 +23,7 @@ The structure of this table is as follows: id, addressLine1, addressLine2, city,
 
 # User Guide
 
-##Using the Database
+## Using the Database
 
 Database interactions are done through Swagger which is a tool used to create RESTful apis using springboot. 
 
