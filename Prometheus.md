@@ -1,4 +1,4 @@
-[Home](https://github.com/willsephton/devops/wiki)
+[Home](https://github.com/willsephton/devops/wiki) - Prometheus and MySQLExporter functionality created and implemented by Will Sephton
 
 Authors:
 * Will Sephton
