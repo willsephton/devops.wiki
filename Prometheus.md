@@ -1,6 +1,7 @@
 [Home](https://github.com/willsephton/devops/wiki)
 
 Authors:
+* Will Sephton
 * Iona Pitt
 
 # What is Prometheus?
