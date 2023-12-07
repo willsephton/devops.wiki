@@ -33,9 +33,17 @@ Below is an HTML code snippet that was inserted into the head of each JSP.
 
 This meta viewpoint tag automatically sets the page width to the value of `device-width` which is 100vww (100% of the viewpoint width). The value `intital-scale` controls the zoom of the page. The default value is 1, but it can be set anywhere from 0.1-10 (negative values are dropped).
 
-Despite this taking care of a lot of the size changes, there are some elements which need to extra changes added to them. Specifically in this case, the table to display map points and users in the `PointsListJSP.jsp` and `user.jsp` pages respectively.
+Despite this taking care of a lot of the size changes, there are some elements which need to extra changes added to them. Specifically in this case, the table to display map points and users in the `PointsListJSP.jsp` and `user.jsp` pages respectively. This table would extend beyond the standard viewpoint boundaries which made the entire page scroll when a user wished to view the end of the table.
 
+![pointListTableExtend](https://github.com/willsephton/devops/assets/91551377/edc2c81c-0c3f-4862-a177-b4ce0014b487)
 
+The Solution to this was the wrap the entire table in a `div` with the below line of code:
+
+`<div style="overflow-x:auto;">`
+
+This style tag locks the table overflow to inside the div to enable to rest of the page to remain static as the table scrolls.
+
+![pointListTableOverflow](https://github.com/willsephton/devops/assets/91551377/c000a83a-f682-45ab-9c6a-48e69ad256df)
 
 
 
@@ -44,4 +52,5 @@ Despite this taking care of a lot of the size changes, there are some elements w
 Quinn Toye completed 'What is a Mobile View ?' section - 01/12/2023
 Quinn Toye added background information to 'User Guide' section (incomplete - images to follow) - 01/12/2023
 Quinn Toye added background information and some code snippets to to 'Developers Guide' (incomplete - further code snippets and explanations needed) 01/12/2023
-Quinn Toye added screenshots to 'User Guide' = 07/12/2023
+Quinn Toye added screenshots to 'User Guide' - 07/12/2023
+Quinn Toye completed 'Developer's Guide' - 07/12/2023
