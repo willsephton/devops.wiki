@@ -55,8 +55,8 @@ This style tag locks the table overflow to inside the div to enable to rest of t
 
 # Updates to Page
 
-Quinn Toye completed 'What is a Mobile View ?' section - 01/12/2023
-Quinn Toye added background information to 'User Guide' section (incomplete - images to follow) - 01/12/2023
-Quinn Toye added background information and some code snippets to to 'Developers Guide' (incomplete - further code snippets and explanations needed) 01/12/2023
-Quinn Toye added screenshots to 'User Guide' - 07/12/2023
-Quinn Toye completed 'Developer's Guide' - 07/12/2023
+1. Quinn Toye completed 'What is a Mobile View ?' section - 01/12/2023
+1. Quinn Toye added background information to 'User Guide' section (incomplete - images to follow) - 01/12/2023
+1. Quinn Toye added background information and some code snippets to to 'Developers Guide' (incomplete - further code snippets and explanations needed) 01/12/2023
+1. Quinn Toye added screenshots to 'User Guide' - 07/12/2023
+1. Quinn Toye completed 'Developer's Guide' - 07/12/2023
