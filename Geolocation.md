@@ -10,7 +10,7 @@ Authors:
 # User Guide
 
 
-# Developer's Guide
+# Developers Guide
 
 
-# Updates
+# Updates to Page
