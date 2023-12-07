@@ -59,3 +59,6 @@ If any issues occur when retrieving the user's location, this `showError` functi
 
 # Updates to Page
 
+1. Quinn Toye completed 'What is Geolocation?' section - 07/12/2023
+1. Quinn Toye completed 'User Guide' section - 07/12/2023
+1. Quinn Toye completed 'Developers Guide' section - 07/12/2023
