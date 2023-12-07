@@ -15,6 +15,8 @@ Therefore the client side view of a web application must be able to automaticall
 
 # User Guide
 
+### Changing webpage window size
+
 From a user perspective, handling viewpoint changes should require no effort whatsoever. The webpage should load to the correct size immediately based on the size of the device display/window.
 
 ![mapFullSize](https://github.com/willsephton/devops/assets/91551377/5d059017-f0ca-41dd-b33f-09619399734d)
@@ -25,6 +27,8 @@ From a user perspective, handling viewpoint changes should require no effort wha
 
 # Developers Guide
 
+### Viewpoint changes
+
 The styling of the page was mostly facilitated through the use of Bootstrap (a CSS framework for the development of responsive web pages) which made the creation of the mobile view quite simple. 
 
 Below is an HTML code snippet that was inserted into the head of each JSP.
@@ -33,7 +37,9 @@ Below is an HTML code snippet that was inserted into the head of each JSP.
 
 This meta viewpoint tag automatically sets the page width to the value of `device-width` which is 100vww (100% of the viewpoint width). The value `intital-scale` controls the zoom of the page. The default value is 1, but it can be set anywhere from 0.1-10 (negative values are dropped).
 
-Despite this taking care of a lot of the size changes, there are some elements which need to extra changes added to them. Specifically in this case, the table to display map points and users in the `PointsListJSP.jsp` and `user.jsp` pages respectively. This table would extend beyond the standard viewpoint boundaries which made the entire page scroll when a user wished to view the end of the table.
+### Dealing with overflowing elements
+
+Despite the meta tag taking care of a lot of the size changes, there are some elements which need to extra changes added to them. Specifically in this case, the tables to display map points and users in the `PointsListJSP.jsp` and `user.jsp` pages respectively. This table would extend beyond the standard viewpoint boundaries which made the entire page scroll when a user wished to view the end of the table.
 
 ![pointListTableExtend](https://github.com/willsephton/devops/assets/91551377/edc2c81c-0c3f-4862-a177-b4ce0014b487)
 
