@@ -17,6 +17,11 @@ Therefore the client side view of a web application must be able to automaticall
 
 From a user perspective, handling viewpoint changes should require no effort whatsoever. The webpage should load to the correct size immediately based on the size of the device display/window.
 
+![mapFullSize](https://github.com/willsephton/devops/assets/91551377/5d059017-f0ca-41dd-b33f-09619399734d)
+![mapMedSize](https://github.com/willsephton/devops/assets/91551377/4d4a54f2-c0e5-42f1-8e29-d862d9190213)
+![mapMobileSize](https://github.com/willsephton/devops/assets/91551377/daa26148-09c6-44f5-8478-ae36782ce0f2)
+![mapMobileSizeNav](https://github.com/willsephton/devops/assets/91551377/8b0c851a-8348-4b32-9bbb-64426ce65b61)
+
 
 # Developers Guide
 
