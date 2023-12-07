@@ -44,3 +44,4 @@ Despite this taking care of a lot of the size changes, there are some elements w
 Quinn Toye completed 'What is a Mobile View ?' section - 01/12/2023
 Quinn Toye added background information to 'User Guide' section (incomplete - images to follow) - 01/12/2023
 Quinn Toye added background information and some code snippets to to 'Developers Guide' (incomplete - further code snippets and explanations needed) 01/12/2023
+Quinn Toye added screenshots to 'User Guide' = 07/12/2023
