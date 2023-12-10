@@ -81,6 +81,9 @@ If you are planning on creating a new page, I would suggest checking the message
 
 ### Class Diagram
 
+![Class Diagram](https://github.com/willsephton/devops/assets/115091926/b101151e-2cdd-45be-871b-9b706adde761)
+
+As you can see above, this is the class diagram for how i18n works within our application, it starts of with the three message properties files; English, German and French. These are then passed into the 
 
 # Updates to Page
 
