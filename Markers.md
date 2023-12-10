@@ -487,6 +487,10 @@ Above is two forms on for adding or modifying a marker and one for inserting a p
 
 ### Class Diagram
 
+![Class Diagram](https://github.com/willsephton/devops/assets/115091926/35f334c2-73d5-432d-a279-af9f4d02cfe3)
+
+As you can see above, this is the class diagram for the how markers are added, edited and displayed within the application. 
+
 # Updates to Page
 
 1. Kyle Roberts created the page and added the basic structure of the page up to the 'How to Modify Markers' section on the 27/11/2023
