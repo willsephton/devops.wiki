@@ -83,8 +83,16 @@ If you are planning on creating a new page, I would suggest checking the message
 
 ![image](https://github.com/willsephton/devops/assets/115091926/a76be12d-33a2-41ab-8d7e-9052dfeaf36e)
 
-As you can see above, this is the class diagram for how i18n works within our application, it start with the CookieLocaleFilter filter which, 
+As you can see above, this is the class diagram is for how i18n works within our application. It starts with the CookieLocaleFilter filter which, for each incoming request, will check if a parameter cookieLocale is available. If yes, its value will be set to browser cookie with the key lang.
+This is then called in the MapApplication as a `@ServletComponent` (above the class), as it scans the folder where the CookieLocaleFilter page is stored, to get the pertinent information. 
+
+This is then passed through the page controller which gets each JSP page which is then used within the application. Within the webpages, this uses a key-value pair with the key of `lang`. We then access this cookie value by using the expression `cookie['lang'].value`. Thus, our page will use that value as preferred locale.
+
+Furthermore, resource bundles are the message.properties files which contain the key-value pairs for the text. Each value is a message which we want to show on the page. Whereas the key will be used to refer to that value on our JSP page. Thus, for each supported language, we will have one specific properties file which is; English, German and French. 
+
+This is brought onto a webpage by the setting the `<fmt:setBundle>` tag to the resource bundle, we then use the `<ftm:message>` tag to refer to the defined key in our properties file.
 
 # Updates to Page
 
 1. Kyle Roberts created the page and added information up to the 'Class Diagrams' section on the 27/11/2023
+2. Kyle Roberts add to the 'Class Diagrams' section on the 10/12/2023
