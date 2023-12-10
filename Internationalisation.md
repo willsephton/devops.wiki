@@ -81,9 +81,9 @@ If you are planning on creating a new page, I would suggest checking the message
 
 ### Class Diagram
 
-![Class Diagram](https://github.com/willsephton/devops/assets/115091926/b101151e-2cdd-45be-871b-9b706adde761)
+![image](https://github.com/willsephton/devops/assets/115091926/a76be12d-33a2-41ab-8d7e-9052dfeaf36e)
 
-As you can see above, this is the class diagram for how i18n works within our application, it starts of with the three message properties files; English, German and French. These are then passed into the 
+As you can see above, this is the class diagram for how i18n works within our application, it start with the CookieLocaleFilter filter which, 
 
 # Updates to Page
 
