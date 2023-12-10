@@ -491,8 +491,17 @@ Above is two forms on for adding or modifying a marker and one for inserting a p
 
 As you can see above, this is the class diagram for the how markers are added, edited and displayed within the application. 
 
+This starts in the MapPoint page, this class is used to pass the relevant information around the application from inserting and retrieving values from the database to displaying said information on the relevant webpages. 
+
+As you can see, the MapPoint class and its valued pass through the interface MapPointRespository and passed into the PageController. This is done by calling the required information from the MapPoint class and passing it into the database which the photoModify page does within its function. 
+
+This information is then passed into the mapPage and then displays each point on the map webpage. The MapApplication class initializes the application and calls the MapPointRepository and currently creates a hard coded marker that is displayed and able to be edited on the application when its run. 
+
+Furthermore, due to the fileUploadDao class called in the PageController, this enables a user to upload a photo of the marker onto the application that signifies how the landmark looks.
+
 # Updates to Page
 
 1. Kyle Roberts created the page and added the basic structure of the page up to the 'How to Modify Markers' section on the 27/11/2023
 2. Kyle Roberts completed the user guide section on the 28/11/2023
 3. Kyle Roberts added further information on the code that allows the map and map marker to function on the 30/11/2023
+4. Kyle Roberts added to the class diagram section on the 10/12/2023
