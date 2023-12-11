@@ -14,7 +14,7 @@ Within this wiki, is various documentation that can be used by both users and de
 * [Project Workflow](https://github.com/willsephton/devops/wiki/Project-Workflows)
 * [Prometheus](https://github.com/willsephton/devops/wiki/Prometheus)
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
-* [Security with Nginx and Letsencrypt](https://github.com/willsephton/devops/wiki/Security-with-Nginx-and-Letsencrypt)
+* [Security with Nginx and Letsencrypt](https://github.com/willsephton/devops/wiki/Security-with-Nginx-and-Let's-Encrypt)
 * [Selenium](https://github.com/willsephton/devops/wiki/Selenium)
 
 
