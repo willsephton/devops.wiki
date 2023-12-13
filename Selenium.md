@@ -22,8 +22,11 @@ once added you can start recording where a window of the page will pop up and yo
 
 <img width="389" alt="image" src="https://github.com/willsephton/devops/assets/91551972/5c3f50cf-3764-4527-aaa8-bbac193113b4">
 
-you can then click on the file click export and click export as JUnit where you can download the JUnit file.
+you can then click on the file click export and click export as JUnit where you can download the JUnit file. 
 
+Open the JUnit file and copy the @test lines of code where you can import the actions into your JUnit integration testing file
+
+<img width="455" alt="image" src="https://github.com/willsephton/devops/assets/91551972/74fde65b-ffea-4467-9867-dc72ca269377">
 
 
 
