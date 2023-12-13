@@ -16,6 +16,14 @@ after adding the extension a new project can be started with the Record a new te
 
 <img width="402" alt="image" src="https://github.com/willsephton/devops/assets/91551972/98d6db58-2e0c-41c6-bcb9-159ab5efb886">
 
+Make sure to give the project a name and then add the base URL of the page you want to record actions for which in the case of the website should be http://localhost:8080 
+
+once added you can start recording where a window of the page will pop up and you can input the test actions that you would like to be replicated, once done close the page.
+
+<img width="389" alt="image" src="https://github.com/willsephton/devops/assets/91551972/5c3f50cf-3764-4527-aaa8-bbac193113b4">
+
+you can then click on the file click export and click export as JUnit where you can download the JUnit file.
+
 
 
 
