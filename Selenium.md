@@ -28,6 +28,7 @@ Open the JUnit file and copy the @test lines of code where you can import the ac
 
 <img width="455" alt="image" src="https://github.com/willsephton/devops/assets/91551972/74fde65b-ffea-4467-9867-dc72ca269377">
 
+A test can then be run from there where the actions will be replicated
 
 
 # Updates to Page
