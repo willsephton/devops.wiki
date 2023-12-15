@@ -44,15 +44,25 @@ Lastly, we wanted to configure Nginx statistics and remote monitoring (`nginx_st
 We had two major issues that we were not able to fix. These issues did not initially impact each other, but would have had an effect later. On top of this, we had one major issue that we were able to fix, but it took many weeks.
 
 ### Issue 1 (FIXED): Docker Compose Linux versioning
+While we managed to eventually fix this issue, it took many weeks and was mostly out of our control. We were not able to use our `docker-compose-deploy.yml` file as it contained newer Docker Compose syntax, requiring v2, and it was not available on our VM. We initially tried changing and removing the syntax, but the file would not work as intended.
 
-### Issue 2: The config file could not find our front end
-was defaulting to Eugene Khyst's JavaScript app
+Every attempt made to upgrade Docker Compose from v1.25.0 to v2.20.0 was met with failure. The VM regarded v1.25.0 as the most recent patch, and we were not sure why. One month later, a compatibility patch was released that allowed us to upgrade. We did this by removing the whole Docker Engine and reinstalling everything. We had already tried this approach in the past, but it finally worked due to the newly released patch.
 
-Docker Compose version
+### Issue 2: The web application's container was unhealthy
+It is not clear why, but our `healthcheck` for our web application's Docker container was failing and exiting due to being unhealthy. This was only on the branch where Nginx configuration and setup was taking place, and did not affect the Master branch. The difficulty with this particular issue is that there are multiple different reasons, all unrelated, which can cause it. We spent a large amount of time researching all the causes of the issue and testing different solutions - such as investigating the possible use of clashing ports or including a `start_period` configuration for the web application before applying the `healthcheck` - but unfortunately due to time constraints we were unable to continue. All other containers however built successfully.
 
+![Issue 2](https://github.com/willsephton/devops/assets/119513502/fd254a21-3983-441b-860c-c27f76607a79)
 
-To mention:
--Nginx statistics and remote monitoring (Nginx_status)
+### Issue 3: The config file could not find our front end
+Despite changing the content of the `cli.sh` script to look for our web application, it continued to default to Eugene Khyst's JavaScript app. This threw an obvious error because we were not using a JavaScript front end, but it was very difficult to see why it was calling Eugene's application despite the directory stating the location of our Java app. In the end, we were not able to fix this due to time constraints, especially after the amount of time fixing Issue 1 had taken.
+
+![Issue 3 Code 1](https://github.com/willsephton/devops/assets/119513502/eb692491-9451-44e6-aee5-33e774fdecf9)
+
+![Issue 3 Code 2](https://github.com/willsephton/devops/assets/119513502/576dd72a-0518-4069-ad06-bda1f599a23c)
+
+The above screenshots show the command run by running the script, and the `webapp` container due to be built as a result. There is no mention in either of those files of Eugene Khyst's front end, meaning it was called from somewhere else.
+
+We have used this as an opportunity to learn, especially different methods of troubleshooting.
 
 # Updates to Page
 
