@@ -14,7 +14,7 @@ Within this wiki, is various documentation that can be used by both users and de
 * [Project Workflow](https://github.com/willsephton/devops/wiki/Project-Workflows)
 * [Prometheus](https://github.com/willsephton/devops/wiki/Prometheus)
 * [Required Software](https://github.com/willsephton/devops/wiki/Required-Software)
-* [Security with Nginx and Letsencrypt](https://github.com/willsephton/devops/wiki/Security-with-Nginx-and-Let's-Encrypt)
+* [Security with Nginx and Let's Encrypt](https://github.com/willsephton/devops/wiki/Security-with-Nginx-and-Let's-Encrypt)
 * [Selenium](https://github.com/willsephton/devops/wiki/Selenium)
 
 
@@ -57,3 +57,4 @@ Group Work Flow:
 4. Iona Pitt added links to 'MySQL' and 'Security with Nginx and Let's Encrypt' pages - 30/11/2023
 5. Iona Pitt added links to 'Docker', 'Prometheus' and 'Selenium' pages. Also updated technologies used throughout the project - 03/12/2023
 6. Kyle Roberts added links to 'GeoLocation' and changed around the links for project workflows and required software - 10/12/2023
+7. Iona Pitt corrected typos and spelling errors - 15/12/2023
